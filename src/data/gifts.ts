@@ -1,6 +1,7 @@
 import imgPringlesKetchup from "../assets/gifts/pringles-ketchup.jpg";
 import imgFlyingPowerAldi from "../assets/gifts/flying-power-aldi.jpg";
 import imgRedbull from "../assets/gifts/redbull.jpg";
+import imgRedbullPistachioBerries from "../assets/gifts/redbull-pistachio-berries.jpg";
 import imgMonsterMangoLoco from "../assets/gifts/monster-mango-loco.jpg";
 import imgKrombacherSpezi from "../assets/gifts/krombacher-spezi.jpg";
 import imgCocaCola from "../assets/gifts/coca-cola.jpg";
@@ -12,6 +13,8 @@ import imgNimm2Plop from "../assets/gifts/nimm2-plop.jpg";
 import imgMonsterRedApple from "../assets/gifts/monster-red-apple.jpg";
 import imgFunnyFrischBakedBbq from "../assets/gifts/funny-frisch-baked-bbq.jpg";
 import imgPomBaerKetchup from "../assets/gifts/pombar-ketchup.jpg";
+import imgTakisFuego from "../assets/gifts/takis-fuego.jpg";
+import imgTakisBlueHeat from "../assets/gifts/takis-blue-heat.jpg";
 import imgSnickers from "../assets/gifts/snickers.jpg";
 import imgMonsterRioPunch from "../assets/gifts/monster-rio-punch.jpg";
 
@@ -57,6 +60,15 @@ export const gifts: Gift[] = [
     priority: 3,
     link: "https://www.amazon.de/s?k=Red+Bull+Original",
     image: imgRedbull,
+  },
+  {
+    id: "redbull-pistachio-berries",
+    name: "Red Bull Winter Edition Pistachio & Berries",
+    description: "Energy Drink mit Pistazien- und Beerengeschmack.",
+    category: "getränke",
+    priority: 3,
+    link: "https://bierfass24.de/red-bull-winter-edition-2026-pistachio-berries-250-ml",
+    image: imgRedbullPistachioBerries,
   },
   {
     id: "monster-mango-loco",
@@ -144,9 +156,27 @@ export const gifts: Gift[] = [
     name: "Pom-Bär Ketchup",
     description: "Knusprige Bärchen mit Ketchup-Geschmack.",
     category: "salziges",
-    priority: 2,
+    priority: 3,
     link: "https://www.amazon.de/s?k=Pom-B%C3%A4r+Ketchup",
     image: imgPomBaerKetchup,
+  },
+  {
+    id: "takis-fuego",
+    name: "Takis Fuego",
+    description: "Scharfe gerollte Maischips mit Chili und Limette.",
+    category: "salziges",
+    priority: 3,
+    link: "https://www.amazon.de/s?k=Takis+Fuego",
+    image: imgTakisFuego,
+  },
+  {
+    id: "takis-blue-heat",
+    name: "Takis Blue Heat",
+    description: "Blaue, scharfe Maischips mit Chili-Limetten-Geschmack.",
+    category: "salziges",
+    priority: 3,
+    link: "https://www.amazon.de/s?k=Takis+Blue+Heat",
+    image: imgTakisBlueHeat,
   },
   {
     id: "nimm2-lachgummi-softies",
